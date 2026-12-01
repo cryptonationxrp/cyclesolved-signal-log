@@ -1,0 +1,12 @@
+{
+ "counts": {
+  "resolved": 7,
+  "shown": 19,
+  "unscanned": 0
+ },
+ "day": "2026-12-01",
+ "events": "readable at https://cyclesolved.com/api/setups/log from the next UTC day; a day sealed before the setup pages are released becomes readable on the day they are released (amendment 2, 27 October 2026)",
+ "hash": "af9b7d08f1ae09c1f09011a80d4465afab2236545777e6a771f3923c777ad89d",
+ "prev_hash": "7934e85eb9713a932010a7d4edb02b597a57bbdc3ecc71b40fb49bbcbcaa1f0f",
+ "rule": "hash = sha256(prev_hash + canonical(events)), hex; prev_hash '' on the first day. canonical = json.dumps(events, sort_keys=True, separators=(',', ':'), ensure_ascii=False), UTF-8 (Python)."
+}
