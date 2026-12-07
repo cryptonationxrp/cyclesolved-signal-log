@@ -1,0 +1,12 @@
+{
+ "counts": {
+  "bases": 31,
+  "issued": 1000,
+  "resolved": 1000
+ },
+ "day": "2026-12-06",
+ "events": "kept in our database; readable when the setup feed is released",
+ "hash": "d714ab50e13ae39a09d81d368edaeb9e42d05d7baf9d9b97641c6a89a0b852b6",
+ "prev_hash": "439bdaeb2f8fa6d7c63aae7f4127e205b0a9330f968213adaf743b85440be750",
+ "rule": "hash = sha256(prev_hash + canonical(events)), hex; prev_hash '' on the first day. canonical = json.dumps(events, sort_keys=True, separators=(',', ':'), ensure_ascii=False), UTF-8 (Python)."
+}
