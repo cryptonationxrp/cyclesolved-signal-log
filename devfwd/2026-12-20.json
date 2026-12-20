@@ -1,0 +1,16 @@
+{
+ "coins": "kept in our database and volume; the hash covers them",
+ "counts": {
+  "covered": 25,
+  "rest": 0,
+  "top": 0
+ },
+ "date": "2026-12-20",
+ "excluded": {
+  "no_first_seen": 1,
+  "not_covered": 82
+ },
+ "hash": "c7a9bcaed9ff4bae0f3a624506826fc037bc80dac6fa320c24ba71e409ae73c2",
+ "prev_hash": "6d23abe47a87833711f7bac2d689befde6fdad356e986105f17c96f7399cb980",
+ "registration_sha256": "bf0429a55267f453864526db9344d9f1f0e6e45314c34cbbc546efee7dd4aeb1"
+}
